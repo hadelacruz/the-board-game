@@ -1,0 +1,15 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "documentation": "Documentation",
+    "deploy": "Deploy Now",
+    "getStarted": "To get started, edit the page.tsx file"
+  },
+  "home": {
+    "title": "The Board Game",
+    "subtitle": "Looking for a starting point or more instructions? Head over to",
+    "templates": "Templates",
+    "or": "or the",
+    "learningCenter": "Learning"
+  }
+}

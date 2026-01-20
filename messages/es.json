@@ -1,0 +1,15 @@
+{
+  "common": {
+    "welcome": "Bienvenido",
+    "documentation": "Documentación",
+    "deploy": "Desplegar Ahora",
+    "getStarted": "Para comenzar, edita el archivo page.tsx"
+  },
+  "home": {
+    "title": "The Board Game",
+    "subtitle": "¿Buscas un punto de partida o más instrucciones? Dirígete a",
+    "templates": "Plantillas",
+    "or": "o al",
+    "learningCenter": "Centro de Aprendizaje"
+  }
+}
