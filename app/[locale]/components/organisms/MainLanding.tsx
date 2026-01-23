@@ -1,12 +1,16 @@
 'use client';
 
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import MultiSelectComboboxTheme from '@atoms/MultiSelectComboboxThem';
 import GameCard from '@molecules/GameCard';
 import Portrait from '@molecules/Portrait';
 import Sponsors from '@molecules/Sponsors';
 import SelectPrice from '@atoms/SelectPrice';
 import SelectRating from '@atoms/SelectRating';
+import EmptyState from '@molecules/shared/EmptyState';
+import GameCardSkeleton from '@molecules/shared/GameCardSkeleton';
+import { Search } from 'lucide-react';
+import { useTranslations } from 'next-intl';
 
 export default function MainLanding() {
   const [selectedThemes, setSelectedThemes] = useState<string[]>([]);
@@ -16,6 +20,7 @@ export default function MainLanding() {
   const [selectedRating, setSelectedRating] = useState<string | undefined>(
     undefined
   );
+  const [loading, setLoading] = useState(false);
 
   const games = [
     {
@@ -104,6 +109,29 @@ export default function MainLanding() {
     return filtered;
   }, [selectedThemes, selectedPriceRange, selectedRating]);
 
+  // Simulate loading when filters change
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
+    setLoading(true);
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 800);
+
+    return () => clearTimeout(timer);
+  }, [selectedThemes, selectedPriceRange, selectedRating]);
+
+  // Check if there are active filters
+  const hasActiveFilters =
+    selectedThemes.length > 0 ||
+    selectedPriceRange !== undefined ||
+    selectedRating !== undefined;
+
+  // Show filtered empty state when filters are active but no games match
+  const hasFilteredEmptyState =
+    hasActiveFilters && filteredGames.length === 0;
+
+  const t = useTranslations('Landing');
+
   return (
     <main className="mt-21 sm:mt-26 md:mx-20 xl:mx-35">
       <Portrait />
@@ -130,9 +158,27 @@ export default function MainLanding() {
         id="games"
         className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 mx-auto p-5"
       >
-        {filteredGames.map((game) => (
-          <GameCard key={game.id} {...game} />
-        ))}
+        {loading ? (
+          Array.from({ length: 4}).map((_, index) => (
+            <GameCardSkeleton key={`skeleton-${index}`} />
+          ))
+        ) : hasFilteredEmptyState ? (
+          <div className="col-span-full">
+            <EmptyState
+              icon={Search}
+              title={t('noGamesMatchFiltersTitle')}
+              description={t('noGamesMatchFiltersDescription')}
+              buttonText={t('clearFilters')}
+              onButtonClick={() => {
+                setSelectedThemes([]);
+                setSelectedPriceRange(undefined);
+                setSelectedRating(undefined);
+              }}
+            />
+          </div>
+        ) : (
+          filteredGames.map((game) => <GameCard key={game.id} {...game} />)
+        )}
       </section>
     </main>
   );

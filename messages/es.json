@@ -15,6 +15,9 @@
     "loadMore":"Cargar Más",
     "price":"Precio",
     "selectTheme":"Seleccionar Temática",
-    "rating":"Calificación"
+    "rating":"Calificación",
+    "noGamesMatchFiltersTitle":"No hay juegos que coincidan con tus filtros",
+    "noGamesMatchFiltersDescription":"Intenta ajustar tus filtros para encontrar más juegos. Tenemos una amplia variedad de juegos de mesa disponibles.",
+    "clearFilters":"Limpiar todos los filtros"
   }
 }

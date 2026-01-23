@@ -15,7 +15,9 @@
     "loadMore":"Load More",
     "price":"Price",
     "selectTheme":"Select Theme",
-    "rating":"Rating"
-
+    "rating":"Rating",
+    "noGamesMatchFiltersTitle":"No games match your filters",
+    "noGamesMatchFiltersDescription":"Try adjusting your filters to find more games. We have a wide variety of board games available.",
+    "clearFilters":"Clear all filters"
   }
 }
