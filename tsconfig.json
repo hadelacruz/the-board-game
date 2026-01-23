@@ -19,7 +19,15 @@
       }
     ],
     "paths": {
-      "@/*": ["./*"]
+      "@atoms/*": ["./app/[locale]/components/atoms/*"],
+      "@molecules/*": ["./app/[locale]/components/molecules/*"],
+      "@organisms/*": ["./app/[locale]/components/organisms/*"],
+      "@templates/*": ["./app/[locale]/components/templates/*"],
+      "@shadcn/*": ["./app/[locale]/components/shadcn/*"],
+      "utils": ["./app/[locale]/lib/utils/cn"],
+      "@i18n": ["./i18n.ts"],
+      "@i18n/*": ["./i18n/*"]
+
     }
   },
   "include": [

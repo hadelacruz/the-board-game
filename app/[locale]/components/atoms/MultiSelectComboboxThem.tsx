@@ -1,0 +1,143 @@
+'use client';
+
+import React, { useState, useCallback } from 'react';
+import { Button } from '@shadcn/ui/button';
+import { Popover, PopoverContent, PopoverTrigger } from '@shadcn/ui/popover';
+import {
+  Command,
+  CommandEmpty,
+  CommandGroup,
+  CommandInput,
+  CommandItem,
+  CommandList,
+} from '@shadcn/ui/command';
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipProvider,
+  TooltipTrigger,
+} from '@shadcn/ui/tooltip';
+import { Check, ChevronsUpDown, FunnelX} from 'lucide-react';
+import { cn } from 'utils';
+import { useTranslations } from 'next-intl';
+
+
+const AVAILABLE_THEMES = [
+  { value: 'strategy', label: 'Strategy' },
+  { value: 'fantasy', label: 'Fantasy' },
+  { value: 'sci-fi', label: 'Sci-Fi' },
+  { value: 'party', label: 'Party' },
+  { value: 'cooperative', label: 'Cooperative' },
+  { value: 'deck-building', label: 'Deck Building' },
+];
+
+type MultiSelectComboboxThemeProps = {
+  value?: string[];
+  onValueChange?: (value: string[]) => void;
+  className?: string;
+};
+
+export default function MultiSelectComboboxTheme({
+  value = [],
+  onValueChange,
+  className,
+}: MultiSelectComboboxThemeProps) {
+  const [open, setOpen] = useState(false);
+  const [searchTerm, setSearchTerm] = useState('');
+
+  // Filter themes based on search term
+  const filteredThemes = AVAILABLE_THEMES.filter((theme) =>
+    theme.label.toLowerCase().includes(searchTerm.toLowerCase())
+  );
+
+  const handleSelect = useCallback(
+    (selectedValue: string) => {
+      const newValue = value.includes(selectedValue)
+        ? value.filter((v) => v !== selectedValue)
+        : [...value, selectedValue];
+      onValueChange?.(newValue);
+    },
+    [value, onValueChange]
+  );
+
+  const handleClear = useCallback(() => {
+    onValueChange?.([]);
+  }, [onValueChange]);
+
+  const t = useTranslations('Landing');
+
+  return (
+    <div className={cn('flex items-center gap-2 w-full sm:w-[250px]', className)}>
+      <Popover open={open} onOpenChange={setOpen}>
+        <PopoverTrigger asChild>
+          <Button
+            variant="outline"
+            role="combobox"
+            aria-expanded={open}
+            className={cn(
+              'justify-between text-left font-normal',
+              value.length > 0 ? 'flex-1' : 'w-full',
+              !value.length && 'text-muted-foreground'
+            )}
+          >
+            {value.length === 0
+              ? t('selectTheme')
+              : `${value.length} theme${value.length > 1 ? 's' : ''} selected`}
+            <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
+          </Button>
+        </PopoverTrigger>
+        <PopoverContent className="w-[250px] p-0" align="start">
+          <Command shouldFilter={false}>
+            <CommandInput
+              placeholder="Search themes..."
+              value={searchTerm}
+              onValueChange={setSearchTerm}
+            />
+            <CommandList>
+              <CommandEmpty>No theme found.</CommandEmpty>
+              <CommandGroup>
+                {filteredThemes.map((theme) => (
+                  <CommandItem
+                    key={theme.value}
+                    value={theme.value}
+                    onSelect={handleSelect}
+                  >
+                    <Check
+                      className={cn(
+                        'mr-2 h-4 w-4',
+                        value.includes(theme.value)
+                          ? 'opacity-100'
+                          : 'opacity-0'
+                      )}
+                    />
+                    {theme.label}
+                  </CommandItem>
+                ))}
+              </CommandGroup>
+            </CommandList>
+          </Command>
+        </PopoverContent>
+      </Popover>
+
+      {/* Clear Filters Button */}
+      {value.length > 0 && (
+        <TooltipProvider>
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Button
+                type="button"
+                variant="ghost"
+                size="icon"
+                className="h-10 w-10"
+                onClick={handleClear}
+              >
+                <FunnelX className="h-4 w-4" />
+              </Button>
+            </TooltipTrigger>
+            <TooltipContent>Clear filters</TooltipContent>
+          </Tooltip>
+        </TooltipProvider>
+      )}
+    </div>
+  );
+}

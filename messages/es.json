@@ -1,15 +1,20 @@
 {
-  "common": {
-    "welcome": "Bienvenido",
-    "documentation": "Documentación",
-    "deploy": "Desplegar Ahora",
-    "getStarted": "Para comenzar, edita el archivo page.tsx"
+  "Languages": {
+    "Spanish": "Español",
+    "English": "English",
+    "Languages": "Languages"
   },
-  "home": {
-    "title": "The Board Game",
-    "subtitle": "¿Buscas un punto de partida o más instrucciones? Dirígete a",
-    "templates": "Plantillas",
-    "or": "o al",
-    "learningCenter": "Centro de Aprendizaje"
+
+  "Landing":{
+    "catalogueTitle":"Ver Juegos",
+    "viewDeals":"Ver Ofertas",
+    "title":"Mejora Tu Noche de Juegos",
+    "description":"Descubre, alquila y juega los mejores juegos de mesa con amigos y familiares. Explora nuestro extenso catálogo y eleva tus noches de juegos a nuevas alturas.",
+    "themeToggle":"Cambiar Tema",
+    "quickView":"Vista Rápida",
+    "loadMore":"Cargar Más",
+    "price":"Precio",
+    "selectTheme":"Seleccionar Temática",
+    "rating":"Calificación"
   }
 }

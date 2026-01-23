@@ -1,15 +1,21 @@
 {
-  "common": {
-    "welcome": "Welcome",
-    "documentation": "Documentation",
-    "deploy": "Deploy Now",
-    "getStarted": "To get started, edit the page.tsx file"
+   "Languages": {
+    "Spanish": "Español",
+    "English": "English",
+    "Languages": "Languages"
   },
-  "home": {
-    "title": "The Board Game",
-    "subtitle": "Looking for a starting point or more instructions? Head over to",
-    "templates": "Templates",
-    "or": "or the",
-    "learningCenter": "Learning"
+
+  "Landing":{
+    "catalogueTitle":"View Games",
+    "viewDeals":"View Deals",
+    "title":"Level Up Your Game Night",
+    "description":"Discover, rent, and play the best board games with friends and family. Explore our extensive catalogue and elevate your game nights to new heights.",
+    "themeToggle":"Toggle Theme",
+    "quickView":"Quick View",
+    "loadMore":"Load More",
+    "price":"Price",
+    "selectTheme":"Select Theme",
+    "rating":"Rating"
+
   }
 }
