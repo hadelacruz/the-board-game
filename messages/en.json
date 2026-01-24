@@ -9,7 +9,7 @@
     "catalogueTitle":"View Games",
     "viewDeals":"View Deals",
     "title":"Level Up Your Game Night",
-    "description":"Discover, rent, and play the best board games with friends and family. Explore our extensive catalogue and elevate your game nights to new heights.",
+    "descriptionPortrait":"Discover, rent, and play the best board games with friends and family. Explore our extensive catalogue and elevate your game nights to new heights.",
     "themeToggle":"Toggle Theme",
     "quickView":"Quick View",
     "loadMore":"Load More",
@@ -18,6 +18,19 @@
     "rating":"Rating",
     "noGamesMatchFiltersTitle":"No games match your filters",
     "noGamesMatchFiltersDescription":"Try adjusting your filters to find more games. We have a wide variety of board games available.",
-    "clearFilters":"Clear all filters"
+    "clearFilters":"Clear all filters",
+    "promotedGamesTitle":"Available Games",
+    "sponsorsTitle":"Sponsors",
+    "community":"Community",
+    "termsConditions":"Terms & Conditions",
+    "privacyPolicy":"Privacy Policy",
+    "inc":"© 2026 Boardy. All rights reserved.",
+    "reviews":"reviews",
+    "players":"players",
+    "game":"Game",
+    "description":"Description",
+    "noDescription":"No description available for this game.",
+    "close":"Close",
+    "addToCart":"Add to Cart"
   }
 }

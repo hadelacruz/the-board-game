@@ -1,0 +1,98 @@
+export const games = [
+  {
+    id: '1',
+    title: 'Monopoly',
+    price: 39.99,
+    rating: 4,
+    players: '2-6',
+    image: '/covers/monopoly_cover.jpg',
+    reviews: 1245,
+    theme: 'economy',
+    description:
+      'Monopoly is a classic board game centered on real estate and financial strategy. Players move around the board buying properties, building houses and hotels, collecting rent, and negotiating with others to grow their economic empire. Throughout the game, smart money management, strategic decisions, and negotiation skills determine who succeeds in bankrupting their opponents. The game blends luck, strategy, and social interaction, creating competitive and engaging gameplay experiences.',
+  },
+  {
+    id: '2',
+    title: 'UNO',
+    price: 14.99,
+    rating: 5,
+    players: '2-10',
+    image: '/covers/uno_cover.jpg',
+    reviews: 2310,
+    theme: 'party',
+    description:
+      'UNO is a fast-paced and accessible card game where the main objective is to be the first player to get rid of all your cards. By matching colors and numbers and using special action cards, the game constantly shifts momentum and keeps players engaged. Its simple rules make it easy to learn, while its energetic gameplay makes it perfect for families, parties, and casual gatherings.',
+  },
+  {
+    id: '3',
+    title: 'Catan',
+    price: 49.99,
+    rating: 5,
+    players: '3-4',
+    image: '/covers/catan_cover.webp',
+    reviews: 1890,
+    theme: 'strategy',
+    description:
+      'Catan is a strategic board game where players settle an island rich in natural resources. Participants must collect and manage resources such as wood, brick, wheat, and ore to build roads, settlements, and cities. Trading and negotiation are essential, as no player receives everything they need. With a modular board that changes every game, Catan offers high replayability and encourages long-term planning and adaptability.',
+  },
+  {
+    id: '4',
+    title: 'Carcassonne',
+    price: 44.99,
+    rating: 4,
+    players: '2-5',
+    image: '/covers/carcassonne_cover.jpg',
+    reviews: 980,
+    theme: 'strategy',
+    description:
+      'Carcassonne is a tile-placement board game where players build a medieval landscape made up of cities, roads, monasteries, and fields. As the map expands, players place followers to claim areas and score points. While the rules are easy to understand, the game offers strategic depth, making it enjoyable for both beginners and experienced players seeking thoughtful decision-making.',
+  },
+  {
+    id: '5',
+    title: 'Ticket to Ride',
+    price: 54.99,
+    rating: 5,
+    players: '2-5',
+    image: '/covers/ticket_cover.jpg',
+    reviews: 1560,
+    theme: 'family',
+    description:
+      'Ticket to Ride is a family-friendly board game focused on building railway routes across a map. Players collect colored cards to claim routes between cities and complete destination tickets for additional points. The game strikes a perfect balance between strategy and simplicity, making it engaging without being overwhelming. Each match offers light competition and rewarding planning.',
+  },
+  {
+    id: '6',
+    title: 'Risk',
+    price: 42.99,
+    rating: 4,
+    players: '2-6',
+    image: '/covers/risk_cover.webp',
+    reviews: 860,
+    theme: 'war',
+    description:
+      'Risk is a classic strategy board game centered on global conquest and domination. Players command armies, reinforce territories, and launch attacks to expand their control across the world map. Diplomacy, temporary alliances, and military planning play a crucial role throughout the game. Every decision can alter the outcome, resulting in intense and highly competitive matches.',
+  },
+  {
+    id: '7',
+    title: 'Dixit',
+    price: 36.99,
+    rating: 5,
+    players: '3-6',
+    image: '/covers/dixit_cover.jpg',
+    reviews: 740,
+    theme: 'creative',
+    description:
+      'Dixit is a creative and storytelling-focused board game built around interpretation and imagination. Players use beautifully illustrated cards to create clues through words or phrases. The challenge lies in being neither too obvious nor too obscure. Dixit promotes creativity, communication, and social interaction, making each game a unique and memorable experience.',
+  },
+  {
+    id: '8',
+    title: 'Scrabble',
+    price: 34.99,
+    rating: 4,
+    players: '2-4',
+    image: '/covers/scrabble_cover.jpg',
+    reviews: 670,
+    theme: 'words',
+    description:
+      'Scrabble is a word-based board game where players use letter tiles to form words on a grid. Each letter has a specific point value, and strategic placement is just as important as vocabulary knowledge. Both competitive and educational, Scrabble encourages language development and logical thinking, making it appealing to players of all ages.',
+  },
+];

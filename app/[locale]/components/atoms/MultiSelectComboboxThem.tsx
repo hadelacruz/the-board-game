@@ -23,12 +23,13 @@ import { useTranslations } from 'next-intl';
 
 
 const AVAILABLE_THEMES = [
-  { value: 'strategy', label: 'Strategy' },
-  { value: 'fantasy', label: 'Fantasy' },
-  { value: 'sci-fi', label: 'Sci-Fi' },
+  { value: 'economy', label: 'Economy' },
   { value: 'party', label: 'Party' },
-  { value: 'cooperative', label: 'Cooperative' },
-  { value: 'deck-building', label: 'Deck Building' },
+  { value: 'strategy', label: 'Strategy' },
+  { value: 'family', label: 'Family' },
+  { value: 'war', label: 'War' },
+  { value: 'creative', label: 'Creative' },
+  { value: 'words', label: 'Words' },
 ];
 
 type MultiSelectComboboxThemeProps = {

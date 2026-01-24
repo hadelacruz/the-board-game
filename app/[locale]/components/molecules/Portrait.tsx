@@ -11,7 +11,7 @@ export default function Portrait() {
     <section
       className="my-3 min-h-[770px] rounded-xl bg-cover bg-center text-white sm:min-h-[770px]"
       style={{
-        backgroundImage: `url('/portrait_image.webp')`,
+        backgroundImage: `url('/portrait.jpg')`,
       }}
     >
       <div className="max-w-7xl py-20 sm:ml-13">
@@ -20,7 +20,7 @@ export default function Portrait() {
             {t('title')}
           </h1>
           <p className="font-regular text-text mb-40 text-xl sm:text-2xl">
-            {t('description')}
+            {t('descriptionPortrait')}
           </p>
           <div className="flex gap-4">
             <ButtonPrimary />

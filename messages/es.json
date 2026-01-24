@@ -9,7 +9,7 @@
     "catalogueTitle":"Ver Juegos",
     "viewDeals":"Ver Ofertas",
     "title":"Mejora Tu Noche de Juegos",
-    "description":"Descubre, alquila y juega los mejores juegos de mesa con amigos y familiares. Explora nuestro extenso catálogo y eleva tus noches de juegos a nuevas alturas.",
+    "descriptionPortrait":"Descubre, alquila y juega los mejores juegos de mesa con amigos y familiares. Explora nuestro extenso catálogo y eleva tus noches de juegos a nuevas alturas.",
     "themeToggle":"Cambiar Tema",
     "quickView":"Vista Rápida",
     "loadMore":"Cargar Más",
@@ -18,6 +18,19 @@
     "rating":"Calificación",
     "noGamesMatchFiltersTitle":"No hay juegos que coincidan con tus filtros",
     "noGamesMatchFiltersDescription":"Intenta ajustar tus filtros para encontrar más juegos. Tenemos una amplia variedad de juegos de mesa disponibles.",
-    "clearFilters":"Limpiar todos los filtros"
+    "clearFilters":"Limpiar todos los filtros",
+    "promotedGamesTitle":"Juegos disponibles",
+    "sponsorsTitle":"Patrocinadores",
+    "community":"Comunidad",
+    "termsConditions":"Términos y Condiciones",
+    "privacyPolicy":"Política de Privacidad",
+    "inc":"© 2026 Boardy. Todos los derechos reservados.",
+    "reviews":"reseñas",
+    "players":"jugadores",
+    "game":"Juego",
+    "description":"Descripción",
+    "noDescription":"No hay descripción disponible para este juego.",
+    "close":"Cerrar",
+    "addToCart":"Agregar al Carrito"
   }
 }

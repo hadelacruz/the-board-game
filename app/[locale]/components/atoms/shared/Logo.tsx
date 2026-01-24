@@ -34,10 +34,10 @@ const Logo = ({ redirectTo, className }: LogoProps) => {
       }
     >
       <Image
-        src={'/logo.jpg'}
+        src={'/logo.png'}
         alt="GameHub Logo"
-        width={60}
-        height={64}
+        width={80}
+        height={74}
         className={`max-[580px]:h-[10vw] max-[580px]:w-[10vw] ${className?.includes('text-') ? 'h-auto w-auto' : ''}`}
       />
       <span

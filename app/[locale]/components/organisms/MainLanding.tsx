@@ -11,6 +11,8 @@ import EmptyState from '@molecules/shared/EmptyState';
 import GameCardSkeleton from '@molecules/shared/GameCardSkeleton';
 import { Search } from 'lucide-react';
 import { useTranslations } from 'next-intl';
+import PromotedGames from '@molecules/PromotedGames';
+import { games } from '../../../../server/data';
 
 export default function MainLanding() {
   const [selectedThemes, setSelectedThemes] = useState<string[]>([]);
@@ -18,63 +20,10 @@ export default function MainLanding() {
     string | undefined
   >(undefined);
   const [selectedRating, setSelectedRating] = useState<string | undefined>(
-    undefined
+    undefined,
   );
   const [loading, setLoading] = useState(false);
-
-  const games = [
-    {
-      id: '1',
-      title: 'Neon Drifters',
-      price: 59.99,
-      rating: 4,
-      players: '2-4',
-      image: '/image1.jpg',
-      reviews: 234,
-      theme: 'sci-fi',
-    },
-    {
-      id: '2',
-      title: 'Elder Woods',
-      price: 44.50,
-      rating: 1,
-      players: '2-4',
-      image: '/image1.jpg',
-      reviews: 189,
-      theme: 'fantasy',
-    },
-    {
-      id: '3',
-      title: 'Chronicles of Valur',
-      price: 85.99,
-      rating: 5,
-      players: '1-4',
-      image: '/image1.jpg',
-      reviews: 312,
-      theme: 'strategy',
-    },
-    {
-      id: '4',
-      title: 'Party Masters',
-      price: 29.99,
-      rating: 3,
-      players: '4-8',
-      image: '/image1.jpg',
-      reviews: 145,
-      theme: 'party',
-    },
-    {
-      id: '5',
-      title: 'Deck Heroes',
-      price: 39.99,
-      rating: 3,
-      players: '2-4',
-      image: '/image1.jpg',
-      reviews: 267,
-      theme: 'deck-building',
-    },
-  ];
-
+  
   // Filter games based on selected themes, price range, and rating
   const filteredGames = useMemo(() => {
     let filtered = games;
@@ -127,22 +76,21 @@ export default function MainLanding() {
     selectedRating !== undefined;
 
   // Show filtered empty state when filters are active but no games match
-  const hasFilteredEmptyState =
-    hasActiveFilters && filteredGames.length === 0;
+  const hasFilteredEmptyState = hasActiveFilters && filteredGames.length === 0;
 
   const t = useTranslations('Landing');
 
   return (
     <main className="mt-21 sm:mt-26 md:mx-20 xl:mx-35">
       <Portrait />
-      <Sponsors />
-      <div className="flex flex-col sm:flex-row sm:justify-between gap-3 px-4">
+      <PromotedGames />
+      <div className="flex flex-col gap-3 px-4 sm:flex-row sm:justify-between">
         <SelectPrice
           value={selectedPriceRange}
           onValueChange={setSelectedPriceRange}
           className="w-full sm:w-[250px]"
         />
-        <div className="flex flex-col sm:flex-row gap-3">
+        <div className="flex flex-col gap-3 sm:flex-row">
           <SelectRating
             value={selectedRating}
             onValueChange={setSelectedRating}
@@ -156,10 +104,10 @@ export default function MainLanding() {
       </div>
       <section
         id="games"
-        className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 mx-auto p-5"
+        className="mx-auto grid grid-cols-1 gap-6 p-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
       >
         {loading ? (
-          Array.from({ length: 4}).map((_, index) => (
+          Array.from({ length: 4 }).map((_, index) => (
             <GameCardSkeleton key={`skeleton-${index}`} />
           ))
         ) : hasFilteredEmptyState ? (
@@ -180,6 +128,7 @@ export default function MainLanding() {
           filteredGames.map((game) => <GameCard key={game.id} {...game} />)
         )}
       </section>
+      <Sponsors />
     </main>
   );
 }
