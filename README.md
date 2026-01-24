@@ -26,6 +26,8 @@
 
 > Discover, rent, and play the best board games with friends and family.
 
+🌐 **[Live Demo](https://boardy-lovat.vercel.app/en)**
+
 ## Table of Contents
 
 - [Features](#features)
