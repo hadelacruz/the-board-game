@@ -10,12 +10,6 @@ import {
 import { useTranslations } from 'next-intl';
 import { cn } from 'utils';
 
-const PRICE_RANGES = [
-  { value: 'under-20', label: 'Under $20' },
-  { value: '20-50', label: '$20 - $50' },
-  { value: 'over-50', label: 'Over $50' },
-];
-
 type SelectPriceProps = {
   value?: string;
   onValueChange?: (value: string | undefined) => void;
@@ -27,6 +21,14 @@ export default function SelectPrice({
   onValueChange,
   className,
 }: SelectPriceProps) {
+  const t = useTranslations('Landing');
+
+  const PRICE_RANGES = [
+    { value: 'under-20', label: `${t('priceUnder')} $20` },
+    { value: '20-50', label: '$20 - $50' },
+    { value: 'over-50', label: `${t('priceOver')} $50` },
+  ];
+
   // Handle toggle functionality - deselect if same value is selected
   const handlePointerDown = (optionValue: string, e: React.PointerEvent) => {
     if (value === optionValue) {
@@ -34,8 +36,6 @@ export default function SelectPrice({
       onValueChange?.(undefined);
     }
   };
-
-  const t = useTranslations('Landing');
 
   return (
     <Select

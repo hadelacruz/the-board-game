@@ -31,6 +31,19 @@
     "description":"Descripción",
     "noDescription":"No hay descripción disponible para este juego.",
     "close":"Cerrar",
-    "addToCart":"Agregar al Carrito"
+    "addToCart":"Agregar al Carrito",
+    "priceUnder":"Menos de",
+    "priceOver":"Más de",
+    "themeEconomy":"Economía",
+    "themeParty":"Fiesta",
+    "themeStrategy":"Estrategia",
+    "themeFamily":"Familia",
+    "themeWar":"Guerra",
+    "themeCreative":"Creativo",
+    "themeWords":"Palabras",
+    "searchThemes":"Buscar temáticas...",
+    "noThemeFound":"No se encontró ninguna temática.",
+    "themesSelected":"temáticas seleccionadas",
+    "themeSelected":"temática seleccionada"
   }
 }

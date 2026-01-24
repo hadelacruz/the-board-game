@@ -9,7 +9,7 @@ export default function Portrait() {
 
   return (
     <section
-      className="my-3 min-h-[770px] rounded-xl bg-cover bg-center text-white sm:min-h-[770px]"
+      className="my-3 min-h-[770px] rounded-xl bg-cover bg-[60%] text-white sm:min-h-[770px] sm:bg-center"
       style={{
         backgroundImage: `url('/portrait.jpg')`,
       }}

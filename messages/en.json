@@ -31,6 +31,19 @@
     "description":"Description",
     "noDescription":"No description available for this game.",
     "close":"Close",
-    "addToCart":"Add to Cart"
+    "addToCart":"Add to Cart",
+    "priceUnder":"Under",
+    "priceOver":"Over",
+    "themeEconomy":"Economy",
+    "themeParty":"Party",
+    "themeStrategy":"Strategy",
+    "themeFamily":"Family",
+    "themeWar":"War",
+    "themeCreative":"Creative",
+    "themeWords":"Words",
+    "searchThemes":"Search themes...",
+    "noThemeFound":"No theme found.",
+    "themesSelected":"themes selected",
+    "themeSelected":"theme selected"
   }
 }

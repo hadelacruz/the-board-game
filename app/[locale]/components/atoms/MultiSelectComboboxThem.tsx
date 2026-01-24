@@ -21,17 +21,6 @@ import { Check, ChevronsUpDown, FunnelX} from 'lucide-react';
 import { cn } from 'utils';
 import { useTranslations } from 'next-intl';
 
-
-const AVAILABLE_THEMES = [
-  { value: 'economy', label: 'Economy' },
-  { value: 'party', label: 'Party' },
-  { value: 'strategy', label: 'Strategy' },
-  { value: 'family', label: 'Family' },
-  { value: 'war', label: 'War' },
-  { value: 'creative', label: 'Creative' },
-  { value: 'words', label: 'Words' },
-];
-
 type MultiSelectComboboxThemeProps = {
   value?: string[];
   onValueChange?: (value: string[]) => void;
@@ -45,6 +34,17 @@ export default function MultiSelectComboboxTheme({
 }: MultiSelectComboboxThemeProps) {
   const [open, setOpen] = useState(false);
   const [searchTerm, setSearchTerm] = useState('');
+  const t = useTranslations('Landing');
+
+  const AVAILABLE_THEMES = [
+    { value: 'economy', label: t('themeEconomy') },
+    { value: 'party', label: t('themeParty') },
+    { value: 'strategy', label: t('themeStrategy') },
+    { value: 'family', label: t('themeFamily') },
+    { value: 'war', label: t('themeWar') },
+    { value: 'creative', label: t('themeCreative') },
+    { value: 'words', label: t('themeWords') },
+  ];
 
   // Filter themes based on search term
   const filteredThemes = AVAILABLE_THEMES.filter((theme) =>
@@ -65,8 +65,6 @@ export default function MultiSelectComboboxTheme({
     onValueChange?.([]);
   }, [onValueChange]);
 
-  const t = useTranslations('Landing');
-
   return (
     <div className={cn('flex items-center gap-2 w-full sm:w-[250px]', className)}>
       <Popover open={open} onOpenChange={setOpen}>
@@ -83,19 +81,19 @@ export default function MultiSelectComboboxTheme({
           >
             {value.length === 0
               ? t('selectTheme')
-              : `${value.length} theme${value.length > 1 ? 's' : ''} selected`}
+              : `${value.length} ${value.length > 1 ? t('themesSelected') : t('themeSelected')}`}
             <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
           </Button>
         </PopoverTrigger>
         <PopoverContent className="w-[250px] p-0" align="start">
           <Command shouldFilter={false}>
             <CommandInput
-              placeholder="Search themes..."
+              placeholder={t('searchThemes')}
               value={searchTerm}
               onValueChange={setSearchTerm}
             />
             <CommandList>
-              <CommandEmpty>No theme found.</CommandEmpty>
+              <CommandEmpty>{t('noThemeFound')}</CommandEmpty>
               <CommandGroup>
                 {filteredThemes.map((theme) => (
                   <CommandItem

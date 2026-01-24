@@ -16,7 +16,7 @@ export default function PromotedGames() {
   const t = useTranslations("Landing")
 
   return (
-    <section className="w-full py-8 px-5 overflow-hidden my-20">
+    <section className="w-full py-8 px-5 overflow-hidden my-15 sm:my-20">
       <h2 className="text-title mb-15 text-3xl font-extrabold sm:text-5xl">
         {t('promotedGamesTitle')}
       </h2>
