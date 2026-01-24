@@ -11,8 +11,6 @@ const sponsors = [
 ]
 
 export default function PromotedGames() {
-  const duplicatedSponsors = [...sponsors, ...sponsors]
-
   const t = useTranslations("Landing")
 
   return (
@@ -20,9 +18,9 @@ export default function PromotedGames() {
       <h2 className="text-title mb-15 text-3xl font-extrabold sm:text-5xl">
         {t('promotedGamesTitle')}
       </h2>
-      <div className="relative flex">
+      <div className="sponsors-container relative flex">
         <div className="flex animate-scroll-left gap-8 px-4">
-          {duplicatedSponsors.map((sponsor, index) => (
+          {sponsors.map((sponsor, index) => (
             <div
               key={index}
               className="flex items-center justify-center flex-shrink-0"
@@ -39,7 +37,7 @@ export default function PromotedGames() {
           ))}
         </div>
         <div className="flex animate-scroll-left gap-8 px-4" aria-hidden="true">
-          {duplicatedSponsors.map((sponsor, index) => (
+          {sponsors.map((sponsor, index) => (
             <div
               key={`duplicate-${index}`}
               className="flex items-center justify-center flex-shrink-0"

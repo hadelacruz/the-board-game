@@ -13,6 +13,7 @@ import { Search } from 'lucide-react';
 import { useTranslations } from 'next-intl';
 import PromotedGames from '@molecules/PromotedGames';
 import { games } from '../../../../server/data';
+import AboutUs from '@molecules/AboutUs';
 
 export default function MainLanding() {
   const [selectedThemes, setSelectedThemes] = useState<string[]>([]);
@@ -23,7 +24,7 @@ export default function MainLanding() {
     undefined,
   );
   const [loading, setLoading] = useState(false);
-  
+
   // Filter games based on selected themes, price range, and rating
   const filteredGames = useMemo(() => {
     let filtered = games;
@@ -128,6 +129,7 @@ export default function MainLanding() {
           filteredGames.map((game) => <GameCard key={game.id} {...game} />)
         )}
       </section>
+      <AboutUs />
       <Sponsors />
     </main>
   );

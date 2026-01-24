@@ -2,7 +2,7 @@
   "Languages": {
     "Spanish": "Español",
     "English": "English",
-    "Languages": "Languages"
+    "Languages": "Lenguajes"
   },
 
   "Landing":{
@@ -44,6 +44,9 @@
     "searchThemes":"Buscar temáticas...",
     "noThemeFound":"No se encontró ninguna temática.",
     "themesSelected":"temáticas seleccionadas",
-    "themeSelected":"temática seleccionada"
+    "themeSelected":"temática seleccionada",
+    "aboutTitle":"Sobre Nosotros",
+    "aboutText1":"Boardy es una tienda especializada en juegos de mesa, fundada en el año 2000 con el objetivo de crear un espacio donde la diversión, la estrategia y la convivencia se unan en una sola experiencia. Desde nuestros inicios, nos hemos enfocado en ofrecer juegos de alta calidad que se adapten a todo tipo de jugadores, desde quienes están dando sus primeros pasos en el mundo de los juegos de mesa hasta jugadores más experimentados que buscan nuevos retos.",
+    "aboutText2":"En Boardy creemos que los juegos de mesa son más que entretenimiento: son una forma de conectar personas, desarrollar habilidades y crear momentos memorables. Por eso, trabajamos con marcas reconocidas y las mejores opciones del mercado para garantizar variedad, calidad y diversión en cada compra. Nuestro compromiso es brindar un servicio confiable, asesoría personalizada y una experiencia que invite a nuestros clientes a descubrir, compartir y disfrutar el verdadero espíritu de los juegos de mesa."
   }
 }

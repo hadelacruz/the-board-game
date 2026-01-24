@@ -160,6 +160,6 @@ body {
   animation: scroll-left 20s linear infinite;
 }
 
-.animate-scroll-left:hover {
+.sponsors-container:hover .animate-scroll-left {
   animation-play-state: paused;
 }
