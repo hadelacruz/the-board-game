@@ -46,10 +46,10 @@ export default function GameCard(props: GameCardProps) {
 
       <CardHeader className="px-4">
         <div className="flex items-start justify-between gap-2">
-          <CardTitle className="text-title line-clamp-2 text-lg transition-colors sm:text-xl">
+          <CardTitle className="text-title line-clamp-2 transition-colors text-2xl">
             {title}
           </CardTitle>
-          <span className="text-primary text-lg font-bold sm:text-xl">
+          <span className="text-primary font-bold text-2xl">
             ${price.toFixed(2)}
           </span>
         </div>
@@ -61,7 +61,7 @@ export default function GameCard(props: GameCardProps) {
             {[1, 2, 3, 4, 5].map((star) => (
               <Star
                 key={star}
-                className={`size-3.5 ${
+                className={`size-4.5 ${
                   star <= rating
                     ? 'fill-secondary text-secondary'
                     : 'fill-muted text-muted'
@@ -70,17 +70,17 @@ export default function GameCard(props: GameCardProps) {
             ))}
           </div>
           <div className="text-foreground/60 flex items-center gap-0.5">
-            <Users className="size-3.5" />
-            <span className="text-sm">{players}</span>
+            <Users className="size-4.5" />
+            <span className="text-[16px]">{players}</span>
           </div>
         </div>
         <div className='flex items center justify-center pt-5'>
-          <span className="text-[16px]">{theme}</span>
+          <span className="text-lg">{theme}</span>
         </div>
 
       </CardContent>
 
-      <CardFooter className="flex gap-2 px-4 pt-8 pb-4">
+      <CardFooter className="flex gap-2 px-4 py-4">
         <Button
           variant="ghost"
           className="bg-foreground/10 hover:bg-foreground/20 flex-1 rounded-lg py-2 text-xs font-bold dark:bg-white/5 dark:hover:bg-white/10"
