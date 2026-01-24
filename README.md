@@ -1,36 +1,99 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+<p align="center">
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
+  </a>
+  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/nextjs/nextjs-icon.svg" alt="nextjs" width="40" height="40"/>
+  </a>
+  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+  </a>  
+  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
+    <img src="https://cdn.creazilla.com/icons/3254431/tailwindcss-icon-icon-lg.png" alt="tailwind" width="52" height="35"/>
+  </a>
+  <a href="https://ui.shadcn.com/" target="_blank" rel="noreferrer">
+    <img src="https://ui.shadcn.com/apple-touch-icon.png" alt="shadcn/ui" width="40" height="40"/>
+  </a>
+  <a href="https://storybook.js.org/" target="_blank" rel="noreferrer">
+    <img src="https://cms.digitalpolygon.com/sites/default/files/2022-07/storybook-logo.png" alt="storybook" width="40" height="40"/>
+  </a>
+  <a href="https://www.npmjs.com/" target="_blank" rel="noreferrer">
+    <img src="https://www.vectorlogo.zone/logos/npmjs/npmjs-ar21.svg" alt="npm" width="60" height="40"/>
+  </a>
+</p>
+
+# Boardy - Board Game Rental Platform
+
+> Discover, rent, and play the best board games with friends and family.
+
+## Table of Contents
+
+- [Features](#features)
+- [Getting Started](#getting-started)
+  - [Development Environment](#development-environment)
+  - [Component Documentation](#component-documentation)
+- [Architecture and Patterns](#architecture-and-patterns)
+
+## Features
+
+- 🎲 **Game Catalogue** - Browse through an extensive collection of board games
+- 🔍 **Advanced Filters** - Filter by theme, price range, and rating
+- ⭐ **Rating System** - View game ratings and reviews
+- 🌐 **Multi-language Support** - Available in English and Spanish
+- 🎨 **Dark/Light Theme** - Toggle between dark and light modes
+- 📱 **Responsive Design** - Fully optimized for mobile, tablet, and desktop
+- 🎠 **Sponsors Carousel** - Infinite scrolling carousel for sponsors
 
 ## Getting Started
 
-First, run the development server:
+Follow these instructions to set up and run the Boardy application:
+
+### Development Environment
+
+1. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+2. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+3. Open [http://localhost:3000](http://localhost:3000) with your browser to see the application.
+
+
+### Component Documentation
+
+To explore our component library and documentation:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run storybook
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+> [!NOTE]
+> Storybook provides an isolated environment to develop and test UI components.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Architecture and Patterns
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Atomic Design Pattern**
 
-## Learn More
+  - Organizes UI components into Atoms, Molecules, Organisms, and Templates
+  - Promotes reusability, consistency, and maintainability
+  - Clear component hierarchy for scalable development
 
-To learn more about Next.js, take a look at the following resources:
+- **Component Structure**
+  ```
+  components/
+  ├── atoms/          # Basic building blocks (buttons, inputs, etc.)
+  ├── molecules/      # Simple component groups (cards, forms, etc.)
+  ├── organisms/      # Complex components (headers, sections, etc.)
+  ├── templates/      # Page-level templates
+  └── shadcn/ui/      # shadcn/ui components
+  ```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
