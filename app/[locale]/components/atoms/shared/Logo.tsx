@@ -34,7 +34,7 @@ const Logo = ({ redirectTo, className }: LogoProps) => {
       }
     >
       <Image
-        src={'/logo.png'}
+        src={'/logo.webp'}
         alt="GameHub Logo"
         width={80}
         height={74}
