@@ -11,7 +11,7 @@ export default function Portrait() {
     <section
       className="my-3 min-h-[770px] rounded-xl bg-cover bg-[60%] text-white sm:min-h-[770px] sm:bg-center"
       style={{
-        backgroundImage: `url('/portrait.jpg')`,
+        backgroundImage: `url('/portrait.webp')`,
       }}
     >
       <div className="max-w-7xl py-20 sm:ml-13">

@@ -5,9 +5,9 @@ import Image from "next/image"
 
 const sponsors = [
   { name: "Sponsor 1", logo: "/hasbro-logo.webp" },
-  { name: "Sponsor 2", logo: "/asmodee.png" },
-  { name: "Sponsor 3", logo: "/mattel.svg" },
-  { name: "Sponsor 4", logo: "/ravensburger.png" },
+  { name: "Sponsor 2", logo: "/asmodee.webp" },
+  { name: "Sponsor 3", logo: "/mattel.webp" },
+  { name: "Sponsor 4", logo: "/ravensburger.webp" },
 ]
 
 export default function Sponsors() {

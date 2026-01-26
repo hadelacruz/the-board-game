@@ -5,7 +5,7 @@ export const games = [
     price: 39.99,
     rating: 4,
     players: '2-6',
-    image: '/covers/monopoly_cover.jpg',
+    image: '/covers/monopoly_cover.webp',
     reviews: 1245,
     theme: 'economy',
     description:
@@ -17,7 +17,7 @@ export const games = [
     price: 14.99,
     rating: 5,
     players: '2-10',
-    image: '/covers/uno_cover.jpg',
+    image: '/covers/uno_cover.webp',
     reviews: 2310,
     theme: 'party',
     description:
@@ -41,7 +41,7 @@ export const games = [
     price: 44.99,
     rating: 4,
     players: '2-5',
-    image: '/covers/carcassonne_cover.jpg',
+    image: '/covers/carcassonne_cover.webp',
     reviews: 980,
     theme: 'strategy',
     description:
@@ -53,7 +53,7 @@ export const games = [
     price: 54.99,
     rating: 3,
     players: '2-5',
-    image: '/covers/ticket_cover.jpg',
+    image: '/covers/ticket_cover.webp',
     reviews: 1560,
     theme: 'family',
     description:
@@ -77,7 +77,7 @@ export const games = [
     price: 36.99,
     rating: 2,
     players: '3-6',
-    image: '/covers/dixit_cover.jpg',
+    image: '/covers/dixit_cover.webp',
     reviews: 740,
     theme: 'creative',
     description:
@@ -89,7 +89,7 @@ export const games = [
     price: 34.99,
     rating: 4,
     players: '2-4',
-    image: '/covers/scrabble_cover.jpg',
+    image: '/covers/scrabble_cover.webp',
     reviews: 670,
     theme: 'words',
     description:

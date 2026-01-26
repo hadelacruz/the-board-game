@@ -4,10 +4,10 @@ import { useTranslations } from "next-intl"
 import Image from "next/image"
 
 const sponsors = [
-  { name: "Sponsor 1", logo: "/uno.svg" },
-  { name: "Sponsor 2", logo: "/monopoly.png" },
-  { name: "Sponsor 3", logo: "/clue.png" },
-  { name: "Sponsor 4", logo: "/scrabble.png" },
+  { name: "Sponsor 1", logo: "/uno.webp" },
+  { name: "Sponsor 2", logo: "/monopoly.webp" },
+  { name: "Sponsor 3", logo: "/clue.webp" },
+  { name: "Sponsor 4", logo: "/scrabble.webp" },
 ]
 
 export default function PromotedGames() {
